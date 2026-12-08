@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+attachments/
+generated_images/
+work/
+*.cms
+*.pem
+*.key
+*.pgdump
+
+/dist/
+/.vercel/

@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: kv-farewell-staging
+    runtime: node
+    plan: starter
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    autoDeployTrigger: "off"
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "24"
+      - key: APP_ORIGIN
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: PG_CA
+        sync: false
+      - key: DATA_KEYS
+        sync: false
+      - key: DATA_KEY_VERSION
+        value: v1
+      - key: INDEX_KEY
+        sync: false
+      - key: STAGING_PASSWORD
+        sync: false
+      - key: PUBLIC_SITE_APPROVED
+        value: "false"
+      - key: PUBLIC_INDEX_APPROVED
+        value: "false"
+      - key: ORGANIZER_APPROVED
+        value: "false"
+      - key: PRODUCTION_READINESS_VERIFIED
+        value: "false"

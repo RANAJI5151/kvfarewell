@@ -1,0 +1,6 @@
+**
+!ops/
+!ops/render-postgres/
+!ops/render-postgres/Dockerfile
+!ops/render-postgres/pg_hba.conf
+!ops/render-postgres/start.sh
